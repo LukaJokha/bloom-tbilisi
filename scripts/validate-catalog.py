@@ -5,6 +5,7 @@ import re
 from collections import Counter
 from bs4 import BeautifulSoup
 from PIL import Image
+from urllib.parse import urlsplit
 
 root = pathlib.Path(__file__).resolve().parents[1]
 dist = root / 'dist'
@@ -32,7 +33,7 @@ assert len(soup.select('#budget option')) == 5
 for element in soup.select('[src], link[href]'):
     relative = element.get('src') or element.get('href')
     if not relative.startswith(('http', '#', 'data:')):
-        assert (dist / relative).is_file(), relative
+        assert (dist / urlsplit(relative).path).is_file(), relative
 for stylesheet in [dist / 'styles.css', dist / 'assets/fonts.css']:
     for relative in re.findall(r'url\([\'\"]?([^\)\'\"]+)', stylesheet.read_text(encoding='utf-8')):
         assert (stylesheet.parent / relative).is_file(), relative
