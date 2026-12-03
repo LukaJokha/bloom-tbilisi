@@ -1,0 +1,11 @@
+{
+  "name": "bloom-tbilisi-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bloom Tbilisi catalog concept using its public Wolt catalog",
+  "scripts": {
+    "start": "node server.cjs",
+    "build": "node scripts/build-worker.mjs",
+    "check": "node --check dist/app.js && node --check server.cjs && node --check worker/index.mjs && python -X utf8 scripts/validate-catalog.py && node --test scripts/worker-sync.test.mjs"
+  }
+}

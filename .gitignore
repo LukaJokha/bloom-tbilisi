@@ -1,0 +1,8 @@
+data/wolt-source.html
+data/wolt-state.json
+data/categories/
+node_modules/
+*.log
+.DS_Store
+dist/server/
+dist/.openai/

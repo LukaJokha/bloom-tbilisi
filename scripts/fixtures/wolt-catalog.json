@@ -1,0 +1,2266 @@
+{
+  "state": {
+    "queries": [
+      {
+        "queryKey": [
+          "venue",
+          "static",
+          "bloom-tbilisi1",
+          "ka",
+          null
+        ],
+        "state": {
+          "data": {
+            "venue": {
+              "name": "Bloom Tbilisi",
+              "phone": "+995595914635"
+            }
+          }
+        }
+      },
+      {
+        "queryKey": [
+          "venue-assortment",
+          "category-listing",
+          "bloom-tbilisi1",
+          null,
+          null,
+          "ka",
+          "no-user"
+        ],
+        "state": {
+          "data": {
+            "assortment_id": "6946bd0db9960f8ece6596c5",
+            "loading_strategy": "full",
+            "primary_language": "ka",
+            "selected_language": "ka",
+            "available_languages": [
+              {
+                "autotranslated": true,
+                "language": "de",
+                "name": "გერმანული"
+              },
+              {
+                "autotranslated": true,
+                "language": "en",
+                "name": "ინგლისური"
+              },
+              {
+                "autotranslated": true,
+                "language": "fr",
+                "name": "ფრანგული"
+              },
+              {
+                "autotranslated": false,
+                "language": "ka",
+                "name": "ქართული"
+              },
+              {
+                "autotranslated": true,
+                "language": "ru",
+                "name": "რუსული"
+              }
+            ],
+            "compliance_info": {
+              "badges": [],
+              "disclaimers": null,
+              "how_search_works": null,
+              "lowest_price_calculation_interval_in_days": 30,
+              "should_display_original_price_for_unit_price": false,
+              "should_display_price_by_subtracting_deposit": false
+            },
+            "categories": [
+              {
+                "id": "b86038718b47caac0b9f51ef",
+                "description": "კომპოზიციები და შეთავაზებები ",
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/699af204172015cdb069fee5",
+                    "blurhash": null
+                  }
+                ],
+                "name": "კატალოგი 2026",
+                "slug": "2026-1",
+                "subcategories": [],
+                "item_ids": [
+                  "8f79180bdcf9ffd15cac473d",
+                  "9a3ca761da777a6b9c3221a8",
+                  "b157b9390d567cfc0ad06a03",
+                  "88f79a68a3f17993157cda63",
+                  "cdbf34d8d852b3c89517e919",
+                  "98f98700762c77bd03536384",
+                  "2926713ac7aa110a82f5f9ec",
+                  "048c7957642f966a64fef652",
+                  "528438507755e6776d4d812f",
+                  "977fc1af1093bd24e75c24a3",
+                  "f19e67760f7088a572a65bca",
+                  "3e0f4bdebfdbc5132fbcc448",
+                  "2e08d2665bcbc409c63eacb7",
+                  "2908cace425ac04995975564",
+                  "9ff64b42ceb2b60e05565372",
+                  "8543124572ce68e1f5b0c40d",
+                  "b80583f4da51f49905f2b177",
+                  "8af0a84ca3e8e898056e5755",
+                  "035072ef28574e7ce14f0b18",
+                  "f4fcd383dc7c1780e67c73a1",
+                  "713aea4c159c66d9651b1deb",
+                  "c385d13f5a9b6e0422941708",
+                  "9cefac2ed4ead012d19958e4",
+                  "ec137b39c24731c3d8afd2e5",
+                  "f04f4d201af5ba35f9ec4b90",
+                  "ea9d0d6d69f426b48bee2657",
+                  "3c70504de78f2e5dc69de975",
+                  "3cff2ae8c8a7db3973aea16a",
+                  "3a7874230e8e52c5566e6119",
+                  "488cf2d6e6946bc6306d8762",
+                  "ef226737b1e095bd40dfbdf4",
+                  "64444ef6b98783e81a5ad8fe",
+                  "0250201614e9c12103809243",
+                  "d66b6c671059d937c07b24b3",
+                  "e8153e199da5cf94eaaacf6d",
+                  "86eea9d49869921586b18e27",
+                  "ec9327deb1730b91ae2491e4",
+                  "604d2de63a5e2dda350dd95d",
+                  "a810b24d51506965cb4be263",
+                  "b1769b12f441ad5553f0f711"
+                ]
+              },
+              {
+                "id": "5e0bd722778db382382b82bb",
+                "description": "თაიგულში არსებული ზოგიერთი ყვავილი შესაძლოა ჩანაცვლდეს იმავე ღირებულების მსგავსი ყვავილით, არსებული მარაგებიდან გამომდინარე.\n\n",
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6946bd7da9d81fcc38c0b2cf",
+                    "blurhash": null
+                  }
+                ],
+                "name": "ჩვენი თაიგულები",
+                "slug": "menucategory-2",
+                "subcategories": [],
+                "item_ids": [
+                  "192558372a9f0e6a5cecb073",
+                  "6bd7db1a938b94ee1eb4c837",
+                  "4a1844aad95de1c1ec28f0be",
+                  "c230d520b099f56b08ee737b",
+                  "9d6b281b8938518845fc1096",
+                  "ea679be5ad59389aca614f75",
+                  "237c63fe7095b8b840c733f3",
+                  "9899e57f7b960d826b0c6ff0",
+                  "73c2abd4f8601e409b0d1b56",
+                  "94cd25ecd644b6b2354ca08c",
+                  "f63e2a7f3e8c4e9189c626a6",
+                  "b7792761010f164b1acd7a50",
+                  "6c1b59dc12883d9311b320cb",
+                  "7e77f33c956896ade7a08752",
+                  "f43861b221f2ba7771fb1db8",
+                  "2d14e72ce8591691d0afc380",
+                  "c35e8a41f5375727ed1bf587",
+                  "2e8cde1db70de7affd1fe58f",
+                  "8a80f51869662224a10a777e",
+                  "4acf646d2d9955935d9ba4c3",
+                  "f9eac9a576ba25783ac76789",
+                  "3e41d0ac65f5a787e5f4a648",
+                  "170efcd2a9cdd58cd2f60b2e",
+                  "65b6f99b056344620f50d49e",
+                  "182d9c8a602c95beec3bad52",
+                  "82618f05316bbae06becd91e",
+                  "65514be8272e6f1880aaa490",
+                  "5bc924689b671137fcd1d24c",
+                  "ea25ad401969a54416a82a25",
+                  "41b42e754ffa1a76043e1a48",
+                  "b40d79720267fa1699188dfd",
+                  "b55246965449d0dc3bb8ec89",
+                  "c8ee401209aec8715792be9d",
+                  "1f368ba777de3d4b0233523b",
+                  "40edba3fa23f20da344c08df",
+                  "a6d3283d951d8d2a2a3d94dc",
+                  "c2023a965d1697043af79652",
+                  "b7917ec13a70f3349c38e399",
+                  "86eea9d49869921586b18e27",
+                  "caf2fb70a2934212d2298fbb",
+                  "7207462c4254fa005eb593ef"
+                ]
+              },
+              {
+                "id": "a1351c6437a296b1a8bb5ea3",
+                "description": "Gifts",
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6961213e66118d5303729793",
+                    "blurhash": null
+                  }
+                ],
+                "name": "საჩუქრები",
+                "slug": "menucategory-3",
+                "subcategories": [],
+                "item_ids": [
+                  "3dfff3e92dd56f8bc3ed90be",
+                  "0a59824b929c859c0f7a46bb",
+                  "5e86f911c525dcb7970ba11b",
+                  "b51f1749e7f73e0924f8e097",
+                  "e0a2746c940cec0f8f6cf1d2"
+                ]
+              },
+              {
+                "id": "8d376cecf43dcd4c4f96d368",
+                "description": "Helium Balloons",
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/696120703585ae8fe5fdd4fa",
+                    "blurhash": null
+                  }
+                ],
+                "name": "ჰელიუმის ბუშტები",
+                "slug": "menucategory-4",
+                "subcategories": [],
+                "item_ids": [
+                  "78e2134849f18ee675d6dd34",
+                  "495671f9a9e6e967f0be51f6",
+                  "90c674101d70bda948a253ab",
+                  "ba4dedc28a0037c85801cedb",
+                  "8905e94b21a0cf353642f030"
+                ]
+              },
+              {
+                "id": "17e0961a5878e298237e618d",
+                "description": "Collection:  Be my Valentine...",
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/696123693585ae8fe5fdd579",
+                    "blurhash": null
+                  }
+                ],
+                "name": "Love and Romance",
+                "slug": "love-and-romance-5",
+                "subcategories": [],
+                "item_ids": [
+                  "127570bf62b2d899f7ea7611",
+                  "7d48d1dc0de50c46f94b5758",
+                  "315ff1e62e890bb74b9407ac",
+                  "8da4f0b986443ad0e98991c5",
+                  "3abd6f968c3b81ff24721f04",
+                  "34eded8d4b0ab6dd81d88b44",
+                  "7e88e55fe2047cb9b75f3c56",
+                  "c3f29c81ae7b5d756ae3fc3c",
+                  "8247e64ab14d828a2478b3e2",
+                  "360cd6fde78fba36c95eb278",
+                  "07bc4ab79cc7510219a4040a",
+                  "18ef5dcc1491ddd6c6ba0ba8",
+                  "c61765a6309a48862f2d262d",
+                  "767b0b0c1ad74d2e9f951aaf",
+                  "5d88dd2c096b42db09b1cfcb",
+                  "5b55fa699f952fdb61e38a05",
+                  "b25757e55bc8f2935d500a27",
+                  "5a5d1d7b6479e06fc99cd421",
+                  "134e99850edc0e47a904f5a0",
+                  "99da0fefdd270076213f9aa8",
+                  "e417d208900e412cc7e21910",
+                  "5b6c632ece74c5d21756737d",
+                  "3d16fe15f48982e16f14129b",
+                  "784afe5e69a210864060d5dd"
+                ]
+              },
+              {
+                "id": "82f4842f6f778d7ce1c7ebd6",
+                "description": "Home Plants and care",
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69613d5f66118d5303729bbb",
+                    "blurhash": null
+                  }
+                ],
+                "name": "ოთახის მცენარეები",
+                "slug": "menucategory-6",
+                "subcategories": [],
+                "item_ids": [
+                  "39ce21396bca0ff067cb35f3",
+                  "f3fb0d8f12d7622ee777f5f3",
+                  "d92895a4c4d5c6e006d97584"
+                ]
+              },
+              {
+                "id": "14d087d485ca9da3a12389d5",
+                "description": "",
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69da03e98bf30fa6c58bef2c",
+                    "blurhash": null
+                  }
+                ],
+                "name": "იასამნები",
+                "slug": "menucategory-7",
+                "subcategories": [],
+                "item_ids": [
+                  "d9bd416a79bde29e21643db7",
+                  "d5a11282fad5d23c5a0d1302",
+                  "806d7c94e66bf0270f167a64",
+                  "2eac549918b5d30ce46324b2"
+                ]
+              },
+              {
+                "id": "49553bc3143a2387b8c8f8ea",
+                "description": "",
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6a304d088cb3655c7601fe33",
+                    "blurhash": null
+                  }
+                ],
+                "name": "ზაფხულის კომპოზიციები",
+                "slug": "menucategory-8",
+                "subcategories": [],
+                "item_ids": [
+                  "2662a102b0c623c4ed45909c",
+                  "146b31e384abfc725252cabe",
+                  "609cd0ec85673f9c09e834c5"
+                ]
+              }
+            ],
+            "items": [
+              {
+                "id": "0250201614e9c12103809243",
+                "name": "ბაცი ვარდისფერი",
+                "description": "3 ვარდის კომპოზიცია",
+                "price": 4600,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69dcecb86b1a81cc68343558",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "035072ef28574e7ce14f0b18",
+                "name": "ფერადი ყუთი \"გაზაფხულის დილა\"",
+                "description": "ყუთი სეზონური ყვავილებით",
+                "price": 18900,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f0a8e2de7f22b84d5283",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "048c7957642f966a64fef652",
+                "name": "ყუთი \"გვირილა\"",
+                "description": "ყუთი გვირილებით",
+                "price": 9500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f0687d25f60394a1013c",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "07bc4ab79cc7510219a4040a",
+                "name": "ჩემი სიყვარულის ენა  My Love Language...",
+                "description": "თეთრი ვარდებით აწყობილი კალათა  white rose basket",
+                "price": 110000,
+                "original_price": 150000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f1f421f4a38c336e422e",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "0a59824b929c859c0f7a46bb",
+                "name": "სასაჩუქრე შოკოლადი",
+                "description": "შოკოლადი სასაჩუქრე",
+                "price": 3500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69831ddfa42bea4f1ef437cc",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "127570bf62b2d899f7ea7611",
+                "name": "\"ჩვილის სუნთქვა\"  Baby Breath...",
+                "description": "თეთრი გიფსოფილას თაიგული \"ჩვილის სუნთქვა\"",
+                "price": 23000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/696123693585ae8fe5fdd579",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "134e99850edc0e47a904f5a0",
+                "name": "The Story about Love",
+                "description": "პატარა გული ვარდებით \"ამბავი სიყვარულისა\"",
+                "price": 13000,
+                "original_price": 15000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/698973a68f9dc6cce2418553",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "146b31e384abfc725252cabe",
+                "name": "ფერადი ღრუბლები",
+                "description": "",
+                "price": 11600,
+                "original_price": 13900,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6a36717d857ce6f36ef2148a",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "170efcd2a9cdd58cd2f60b2e",
+                "name": "ვარდისფერი ყუთი Pink Box",
+                "description": "სასაჩუქრე ვარდისფერი ყუთი ვარდებით და ლილიით",
+                "price": 9500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69831de9a2c5decc0bfda6a2",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "182d9c8a602c95beec3bad52",
+                "name": "Pinky",
+                "description": "MIX თაიგული მარაგში არსებული ფერებით (For Birthdays)",
+                "price": 17000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f20021f4a38c336e4231",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "18ef5dcc1491ddd6c6ba0ba8",
+                "name": "საჩუქარი შენთვის / Gift For You",
+                "description": "ვარდების და შოკოლადის სასაჩუქრე ასორტი",
+                "price": 26000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69614023716635e9be1a4c79",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "192558372a9f0e6a5cecb073",
+                "name": "კალათა \"სეზონური მიქსი\"",
+                "description": "აწყობილი კალათა მარაგში არსებული სეზონური ყვავილებით",
+                "price": 5500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/696121ee716635e9be1a4856",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "1f368ba777de3d4b0233523b",
+                "name": "Just Because",
+                "description": "ყუთი ქრიზანთემებით",
+                "price": 19900,
+                "original_price": 25000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f1e021f4a38c336e4221",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "237c63fe7095b8b840c733f3",
+                "name": "\"ისე, უბრალოდ\"   Top Pick",
+                "description": "ქრიზანთემების თაიგული (მარაგში არსებული  ფერებით)",
+                "price": 7500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6965fbf366118d53037313f5",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "2662a102b0c623c4ed45909c",
+                "name": "სიყვარული რომელიც არ ქრება",
+                "description": "",
+                "price": 9900,
+                "original_price": 15900,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6a3671d6857ce6f36ef2149e",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "2908cace425ac04995975564",
+                "name": "თეთრი კალათა",
+                "description": "თეთრი კალათა გერბერებით",
+                "price": 6900,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f11323e151913f38bbaf",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "2926713ac7aa110a82f5f9ec",
+                "name": "მინი კალათა",
+                "description": "მისალოცი მინი კალათა სეზონური ყვავილებით",
+                "price": 5000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f05b7d25f60394a10139",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "2d14e72ce8591691d0afc380",
+                "name": "ჯუჯა ვარდების თაიგული 20 ც",
+                "description": "თაიგული 20 ც ჯუჯა ვარდით (ფერების არჩევა შესაძლებელია)",
+                "price": 38000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/696f22f831c080cd8a6e2831",
+                    "blurhash": null
+                  },
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6973ab8c5790090b1e1cd9fa",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "2e08d2665bcbc409c63eacb7",
+                "name": "ყვითელი კალათა",
+                "description": "ყვითელი კალათა მარაგში არსებული  შერეული ყვავილებით",
+                "price": 6900,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f0b7e2de7f22b84d528f",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "2e8cde1db70de7affd1fe58f",
+                "name": "ნარინჯი",
+                "description": "ნარინჯისფერი სპრეი ვარდების თაიგული",
+                "price": 16000,
+                "original_price": null,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/697b5c8c8d71993ce330c63c",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "2eac549918b5d30ce46324b2",
+                "name": "იასამნები ყუთში",
+                "description": "იასამნები ყუთით",
+                "price": 11100,
+                "original_price": 14900,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69dced0f6b1a81cc6834359e",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "315ff1e62e890bb74b9407ac",
+                "name": "\"მიყვარხარ\"  I love You",
+                "description": "50 ც წითელი ვარდის თაიგული",
+                "price": 65000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69613a0f716635e9be1a4bf2",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "34eded8d4b0ab6dd81d88b44",
+                "name": "სპრეი ვარდები მასიურ მოწნულ ჩანთაში (XL)",
+                "description": "მარაგში არსებული ფერებით 60 სპრეი ვარდი მოწნულ ჩანთაში size (XL)",
+                "price": 79900,
+                "original_price": 105000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/697b5b258d71993ce330c572",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "360cd6fde78fba36c95eb278",
+                "name": "ყუთი ბობო  BoBo Balloons",
+                "description": "ყუთი ბობო ბუშტი  (Great Choice For birthdays)",
+                "price": 13900,
+                "original_price": 16900,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/698da1b70edcf1136ce12559",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "39ce21396bca0ff067cb35f3",
+                "name": "დრაცენა / Dracena",
+                "description": "ოთახის მცენარე დრაცენა",
+                "price": 6500,
+                "original_price": null,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6964a66e38b41bac5ad31704",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "3a7874230e8e52c5566e6119",
+                "name": "ფერადი ალსტრომერია",
+                "description": "მარაგში არსებული ფერების თაიგული",
+                "price": 7500,
+                "original_price": 8500,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69dcecff6b1a81cc68343570",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "3abd6f968c3b81ff24721f04",
+                "name": "სპრეი ვარდები მოწნულ ჩანთაში (L)",
+                "description": "მარაგში არსებული ფერებით 40 სპრეი ვარდის  ჩანთა (size L)",
+                "price": 70000,
+                "original_price": null,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/697b5aaa8d71993ce330c535",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "3c70504de78f2e5dc69de975",
+                "name": "1 თეთრი ვარდი",
+                "description": "1 ცალი თეთრი ვარდი",
+                "price": 1700,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69bc10b7e2d6c76324a641b0",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "3cff2ae8c8a7db3973aea16a",
+                "name": "მშვენიერი ირისი",
+                "description": "თაიგული ირისებით",
+                "price": 6900,
+                "original_price": 9900,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69c2e6e549d0c19e440a9092",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "3d16fe15f48982e16f14129b",
+                "name": "დედოფალი \"The Queen\"",
+                "description": "ყუთი ლილიით და სპრეი ვარდებით",
+                "price": 18000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a158ed96d75d61e246d502",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "3dfff3e92dd56f8bc3ed90be",
+                "name": "ხელოვნური მინდვრის ყვავილების თაიგული",
+                "description": "თაიგული 10 ც ხელოვნური მინდვრის ყვავილით",
+                "price": 8500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69831ddda2c5decc0bfda6a0",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "3e0f4bdebfdbc5132fbcc448",
+                "name": "ყუთი სინაზე",
+                "description": "თეთრი ყუთი ყვავილებით",
+                "price": 16500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f0eb7d25f60394a1015b",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "3e41d0ac65f5a787e5f4a648",
+                "name": "1 წითელი ვარდი",
+                "description": "1 ცალი წითელი ვარდი",
+                "price": 1400,
+                "original_price": 1700,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6981e947c8a51006a9a8404b",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "40edba3fa23f20da344c08df",
+                "name": "ოცნება",
+                "description": "მინი ვარდების ყუთი",
+                "price": 23000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f20821f4a38c336e4236",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "41b42e754ffa1a76043e1a48",
+                "name": "ქრიზანთემები kraft ის  ჩანთით (kraft bag of seasonal crizantema))",
+                "description": "",
+                "price": 9500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f21821f4a38c336e423a",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "488cf2d6e6946bc6306d8762",
+                "name": "იასამნების ჰაეროვანი თაიგული",
+                "description": "იასამნების თაიგული",
+                "price": 7900,
+                "original_price": 15900,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69dced3a73316796ef909e5c",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "495671f9a9e6e967f0be51f6",
+                "name": "წითელი გული",
+                "description": "ჰელიუმის ბუშტები: წითელი გული, 10 ცალი",
+                "price": 9900,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/696120703585ae8fe5fdd4fa",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "4a1844aad95de1c1ec28f0be",
+                "name": "\"ცისარტყელა\" Baby Rainbow",
+                "description": "ფერადი გიფსოფილას თაიგული \"ცისარტყელა'",
+                "price": 23000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/696123e73585ae8fe5fdd586",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "4acf646d2d9955935d9ba4c3",
+                "name": "ყვითელი ქრიზანთემები",
+                "description": "თაიგული 5 ქრიზანთემით",
+                "price": 9500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69804ed3ee003e28d1ce08e1",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "528438507755e6776d4d812f",
+                "name": "ყუთი მზესუმზირებით",
+                "description": "მზესუმზირებით აწყობილი ყუთი",
+                "price": 19900,
+                "original_price": 24000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f08c7d25f60394a10145",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "5a5d1d7b6479e06fc99cd421",
+                "name": "საჩუქარი \"მარგალიტი\"",
+                "description": "თეთრი ვარდებისა და რაფელოს ტანდემი",
+                "price": 25000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/698973a08f9dc6cce2418552",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "5b55fa699f952fdb61e38a05",
+                "name": "საჩუქარი  Becouse you are special!",
+                "description": "სასაჩუქრე ნაკრები ვალეტინობის დღისთვის ვარდებით, ტკბილეულით და შუშხუნა ღვინით",
+                "price": 13900,
+                "original_price": 18000,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f21e21f4a38c336e423c",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "5b6c632ece74c5d21756737d",
+                "name": "პიონისებრი ვარდები ანუ \"Golden Melon Romance\"",
+                "description": "10 პიონისებრი ვარდის თაიგული",
+                "price": 18500,
+                "original_price": 19900,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69899d215b01ba0990cc3906",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "5bc924689b671137fcd1d24c",
+                "name": "კალათა \"მხოლოდ შენთვის\" - Just For You",
+                "description": "კალათა მარაგში არსებული ყვავილებით (Gift idea)",
+                "price": 6500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f1af5b01ba0990cbb9a7",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "5d88dd2c096b42db09b1cfcb",
+                "name": "ჰელიუმის დათუნია",
+                "description": "ჰელიუმის დათუნია 1 ცალი",
+                "price": 1800,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/696120c566118d530372977a",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "5e86f911c525dcb7970ba11b",
+                "name": "გიგანტი სტიჩი",
+                "description": "გიგანტური ზომის სტიჩი",
+                "price": 22000,
+                "original_price": 26000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/698b40194fe07fe9e18a34ae",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "604d2de63a5e2dda350dd95d",
+                "name": "პიონები",
+                "description": "",
+                "price": 10062,
+                "original_price": 12900,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6a1ab603124b322edb3b4692",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "609cd0ec85673f9c09e834c5",
+                "name": "ზაფხულის მშვენება",
+                "description": "",
+                "price": 13900,
+                "original_price": 16900,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6a33d86ad83d569f91242a0a",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "64444ef6b98783e81a5ad8fe",
+                "name": "მინი ჯუჯა ვარდების თაიგული\" სინაზე\"",
+                "description": "5 ტოტი ჯუჯა ვარდების თაიგული (თეთრი)",
+                "price": 11200,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69dcecc96b1a81cc6834355b",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "65514be8272e6f1880aaa490",
+                "name": "იისფერი კოცნა Purple Kiss...",
+                "description": "თაიგული იისფერი კოცნა",
+                "price": 12000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f1c05b01ba0990cbb9b0",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "65b6f99b056344620f50d49e",
+                "name": "\"ემოცია\"",
+                "description": "შოპაის და ლილიას ტანდემი \"ემოცია\"",
+                "price": 9000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6964a68d66118d530372dce4",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "6bd7db1a938b94ee1eb4c837",
+                "name": "\"სინარნარე\"",
+                "description": "ასტრომერიების თაიგული \"სინარნარე\" Most Loved (მარაგში არსებული ფერებით)",
+                "price": 7900,
+                "original_price": 10500,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6961228966118d53037297bb",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "6c1b59dc12883d9311b320cb",
+                "name": "\"მხოლოდ შენთვის\" Just for you",
+                "description": "სეზონური ყვავილების ჩანთა",
+                "price": 6500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69613e5f716635e9be1a4c50",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "713aea4c159c66d9651b1deb",
+                "name": "მინი კალათა 'ლიმონი\"",
+                "description": "კალათა ლიმონისფერი ტონებით",
+                "price": 4500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f0df7d25f60394a10156",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "7207462c4254fa005eb593ef",
+                "name": "ტკბილი ემოცია",
+                "description": "",
+                "price": 27000,
+                "original_price": 31200,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6aec4b5cc82b63012eddff8c",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "73c2abd4f8601e409b0d1b56",
+                "name": "კალათა გერბერით",
+                "description": "აწყობილი კალათა  გერბერით",
+                "price": 4500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69612922716635e9be1a49f8",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "767b0b0c1ad74d2e9f951aaf",
+                "name": "მინი სტიჩი",
+                "description": "რბილი სათამაშო სტიჩი",
+                "price": 6800,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69614175716635e9be1a4c8f",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "784afe5e69a210864060d5dd",
+                "name": "Be my Valentine",
+                "description": "სასაჩუქრე ნაკრები",
+                "price": 23000,
+                "original_price": 29500,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6992bb2cc7fede311b19f6f3",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "78e2134849f18ee675d6dd34",
+                "name": "ჰელიუმის წითელი გული",
+                "description": "1 წითელი გული",
+                "price": 1200,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f1b65b01ba0990cbb9ab",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "7d48d1dc0de50c46f94b5758",
+                "name": "მომწონხარ... \"I like You\"",
+                "description": "25 წითელი ვარდის თაიგული",
+                "price": 33150,
+                "original_price": 39000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/696138933585ae8fe5fdd7d8",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "7e77f33c956896ade7a08752",
+                "name": "Kraft კალათა",
+                "description": "სეზონური ყვავილების კალათა",
+                "price": 6500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f21121f4a38c336e4238",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "7e88e55fe2047cb9b75f3c56",
+                "name": "წითელი ვარდების კალათა Red Rose Basket M",
+                "description": "100 ცალი წითელი ვარდის კალათა",
+                "price": 150000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/697c72138d71993ce330f07a",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "806d7c94e66bf0270f167a64",
+                "name": "იასმნები საშუალო ზომის",
+                "description": "საშუალო ზომის თაიგული იასამნებით",
+                "price": 7500,
+                "original_price": 8900,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69dceca93c7046e2a6b0b0bc",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "8247e64ab14d828a2478b3e2",
+                "name": "წითელი ვარდების კალათა Red Rose Basket XL",
+                "description": "300 წითელი ვარდის კალათა",
+                "price": 360000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/697c71ba789a4f50f682d085",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "82618f05316bbae06becd91e",
+                "name": "ასტრომერიების ჩანთა",
+                "description": "ჩანთა ჭრელი ასტრომერიებით",
+                "price": 5900,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f1d85b01ba0990cbb9d1",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "8543124572ce68e1f5b0c40d",
+                "name": "კალათა  \"ცეროდენა\"",
+                "description": "მინი კალათა მარაგში არსებული  ფერის ქრიზანთემებით",
+                "price": 4900,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f0b0e2de7f22b84d528b",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "86eea9d49869921586b18e27",
+                "name": "დღის თაიგული",
+                "description": "",
+                "price": 79900,
+                "original_price": 110000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6a08ce7e90aada8d921646e9",
+                    "blurhash": null
+                  },
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6a08ce7e90aada8d921646e8",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "88f79a68a3f17993157cda63",
+                "name": "დედოფალი \"The Queen\"",
+                "description": "ყუთი ლილიით და სპრეი ვარდებით",
+                "price": 16000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a158ed96d75d61e246d502",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "8905e94b21a0cf353642f030",
+                "name": "1 ცალი ჰელიუმის დათუნია",
+                "description": "ჰელიუმის დათუნია 1 ც",
+                "price": 1800,
+                "original_price": null,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/698b40474fe07fe9e18a34f2",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "8a80f51869662224a10a777e",
+                "name": "20 ვარდისფერი ვარდი Blush",
+                "description": "20 ვარდისფერი ვარდის თაიგული",
+                "price": 29000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69804f5ce4940faa6a4e72b6",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "8af0a84ca3e8e898056e5755",
+                "name": "ფერადი ყუთი \"გაზაფხულის საღამო\"",
+                "description": "ყუთი ფერადი ყვავილებით",
+                "price": 19900,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f04d23e151913f38bb8b",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "8da4f0b986443ad0e98991c5",
+                "name": "\"სამუდამოდ\" Forever...",
+                "description": "100 ცალი წითელი ვარდის თაიგული",
+                "price": 99900,
+                "original_price": 149500,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6964a68138b41bac5ad3170b",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "8f79180bdcf9ffd15cac473d",
+                "name": "ჰორტენზია",
+                "description": "მისი უდიდებულესობა ჰორტენზია მარაგში არსებული ფერებით (ცისფერი ან  ვარდისფერი)",
+                "price": 7500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/699d4a6f3eb3341f036f10cd",
+                    "blurhash": null
+                  },
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/699af3b4017a1a25739fa56b",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "90c674101d70bda948a253ab",
+                "name": "წითელი გული",
+                "description": "ჰელიუმის ბუშტები; წითელი გული, 5 ცალი",
+                "price": 6000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6961421266118d5303729c15",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "94cd25ecd644b6b2354ca08c",
+                "name": "\"საოცრება\"  Miracle",
+                "description": "ჯუჯა ვარდების თაიგული  \"საოცრება\"",
+                "price": 28000,
+                "original_price": 39000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6961398d66118d5303729b67",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "977fc1af1093bd24e75c24a3",
+                "name": "თაიგული მზესუმზირებით",
+                "description": "მზესუმზირებით აწყობილი თაიგული",
+                "price": 9000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6efebe2de7f22b84d523c",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "9899e57f7b960d826b0c6ff0",
+                "name": "ჯუჯა ვარდების თაიგული",
+                "description": "ჯუჯა ვარდების თაიგული 8 ც (მარაგში არსებული ფერებით)",
+                "price": 12900,
+                "original_price": 15000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69749d4a5790090b1e1ce7a1",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "98f98700762c77bd03536384",
+                "name": "კალათა \"გვირილა\"",
+                "description": "გვირილა ქრიზანთემებით აწყობილი კალათა",
+                "price": 8000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f0d77d25f60394a10154",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "99da0fefdd270076213f9aa8",
+                "name": "მორცხვი ვარდისფერი  \"Shy Pink-white\"",
+                "description": "10 ვარდისფერი ვარდის ფაეროვნება",
+                "price": 16500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6989913f5b01ba0990cc3612",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "9a3ca761da777a6b9c3221a8",
+                "name": "დელფინიუმი- ფირუზისფერი მშვენიერება",
+                "description": "5 ტოტი დახვეწილი დელფინიუმის თაიგული",
+                "price": 16500,
+                "original_price": null,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/699d49ce14f2a96f977696f0",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "9cefac2ed4ead012d19958e4",
+                "name": "გაზაფხულის წვიმა",
+                "description": "ჯუჯა მიხაკების და ქრიზანთემების ტანდემი",
+                "price": 18000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f0627d25f60394a1013a",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "9d6b281b8938518845fc1096",
+                "name": "\"სინატიფე\"",
+                "description": "10 თეთრი ვარდის თაიგული (Romantic...)",
+                "price": 13900,
+                "original_price": 15000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6964a67838b41bac5ad31707",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "9ff64b42ceb2b60e05565372",
+                "name": "ვარდისფერი კალათა",
+                "description": "ვარდისფერი კალათა ქრიზანთემებით",
+                "price": 6900,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f0707d25f60394a1013d",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "a6d3283d951d8d2a2a3d94dc",
+                "name": "პიონისებრი ვარდები",
+                "description": "10 პიონისებრი ვარდის თაიგული მარაგში არსებული ფერის მიხედვით",
+                "price": 17000,
+                "original_price": 18500,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69bcf459e2d6c76324a653dd",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "a810b24d51506965cb4be263",
+                "name": "პიონების თაიგული",
+                "description": "",
+                "price": 11622,
+                "original_price": 14900,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6a1ab4b1ecb12f53d468cf7c",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "b157b9390d567cfc0ad06a03",
+                "name": "სპრეი ვარდები მოწნულ ჩანთაში (L)",
+                "description": "მარაგში არსებული ფერებით 40 სპრეი ვარდის  ჩანთა (size L)",
+                "price": 79900,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/697b5aaa8d71993ce330c535",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "b1769b12f441ad5553f0f711",
+                "name": "პიონები",
+                "description": "",
+                "price": 7120,
+                "original_price": 8900,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6a1ab449752cdcbca87af2e0",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "b25757e55bc8f2935d500a27",
+                "name": "ყველაფერი სიყვარულზე  All About Love...",
+                "description": "პრემიუმ ყუთი წითელი ვარდებით PREMIUM BOX",
+                "price": 28000,
+                "original_price": 32000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f1e721f4a38c336e4226",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "b40d79720267fa1699188dfd",
+                "name": "1 Stem of ellegance - Royal Lilly",
+                "description": "სამეფო ლილია 1 ტოტი",
+                "price": 5500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a159ce14f2a96f9777e19a",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "b51f1749e7f73e0924f8e097",
+                "name": "მინი სტიჩი",
+                "description": "მინი ზომის სტიჩი (ცისფერი ან ვარდისფერი)\nმიუთითეთ სასურველი ფერი შეკვეთისას",
+                "price": 5000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/698b40244fe07fe9e18a34b8",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "b55246965449d0dc3bb8ec89",
+                "name": "სიფერადე",
+                "description": "ასტრომერიების კომპოზიცია ყუთში",
+                "price": 13900,
+                "original_price": 22000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f1cc5b01ba0990cbb9c0",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "b7792761010f164b1acd7a50",
+                "name": "\"სამეფო ელეგანტურობა\" Royal Ellegance",
+                "description": "5 ტოტი ლილიისაგან შემდგარი თაიგული    (Great For  Birthday)",
+                "price": 20000,
+                "original_price": 23000,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69613c95716635e9be1a4c1c",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "b7917ec13a70f3349c38e399",
+                "name": "იასამნები",
+                "description": "იასამნების კომპოზიცია ძალიან  დიდი ჩანთით",
+                "price": 29500,
+                "original_price": 43000,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69dced256b1a81cc683435a1",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "b80583f4da51f49905f2b177",
+                "name": "კალათა \"გვირილების სამყარო\"",
+                "description": "გვირილა ქრიზანთემებით აწყობილი კალათა",
+                "price": 6700,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f0cbe2de7f22b84d5298",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "ba4dedc28a0037c85801cedb",
+                "name": "5 ც ვარდისფერი გული",
+                "description": "5 ცალი ჰელიუმის ვარდისფერი გული",
+                "price": 6000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/698b40344fe07fe9e18a34e6",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "c2023a965d1697043af79652",
+                "name": "1 თეთრი ვარდი",
+                "description": "1 ცალი თეთრი ვარდი",
+                "price": 1500,
+                "original_price": 1700,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69be23a3e2d6c76324a691ed",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "c230d520b099f56b08ee737b",
+                "name": "ლილია, იგივე შროშანი...",
+                "description": "ლილიების თაიგული (3 ტოტი)  \"Soft caring for you \"",
+                "price": 14500,
+                "original_price": 16500,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/696124c466118d530372980e",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "c35e8a41f5375727ed1bf587",
+                "name": "ვარდები ყუთში / roses in a box",
+                "description": "ვარდები ყუთში",
+                "price": 12000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69749cc94af2fcbd36bd94e2",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "c385d13f5a9b6e0422941708",
+                "name": "ყუთი \"პაწაწინა\"",
+                "description": "მინი ყუთი გვირილებით",
+                "price": 9000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f099e2de7f22b84d527b",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "c3f29c81ae7b5d756ae3fc3c",
+                "name": "წითელი ვარდების კალათა L",
+                "description": "200 ცალი წითელი ვარდის კალათა",
+                "price": 279900,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/697c721f8d71993ce330f085",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "c61765a6309a48862f2d262d",
+                "name": "წითელი ვარდები + სასაჩუქრე შოკოლადი",
+                "description": "20 წითელი ვარდი სასაჩუქრე შოკოლადის ყუთით (20 red roses + chocolate box)",
+                "price": 35000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6981ea09e4940faa6a4ed3c2",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "c8ee401209aec8715792be9d",
+                "name": "ზღაპარი",
+                "description": "ფერადი გიფსოფილის კომპოზიცია ყუთში",
+                "price": 19500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f1c65b01ba0990cbb9b6",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "caf2fb70a2934212d2298fbb",
+                "name": "madam rose",
+                "description": "მარაგშიარსებული სპრეი ვარდების თაიგული",
+                "price": 13900,
+                "original_price": 16900,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6aec4adf54e7bffcf41c10c6",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "cdbf34d8d852b3c89517e919",
+                "name": "სასაჩუქრე შოკოლადი",
+                "description": "შოკოლადი სასაჩუქრე",
+                "price": 3500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69831ddfa42bea4f1ef437cc",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "d5a11282fad5d23c5a0d1302",
+                "name": "იასამნების კალათა",
+                "description": "თეთრი კალათა  თავბრუდამხვევიიასამნებით",
+                "price": 36000,
+                "original_price": 43000,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69dceced6b1a81cc6834355e",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "d66b6c671059d937c07b24b3",
+                "name": "მშვენიერი ირისი",
+                "description": "თაიგული ირისებით",
+                "price": 6500,
+                "original_price": 9900,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69c2e6e549d0c19e440a9092",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "d92895a4c4d5c6e006d97584",
+                "name": "თაიგულის კვება",
+                "description": "თაიგულის ვიტამინები, უხანგრძლივებს  თაიგულს სიცოცხლისუნარიანობას (1 ც)",
+                "price": 400,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/697e619eee003e28d1cdef8c",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "d9bd416a79bde29e21643db7",
+                "name": "იასამნები",
+                "description": "",
+                "price": 9700,
+                "original_price": 13000,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69dcec9a3c7046e2a6b0b0ba",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "e0a2746c940cec0f8f6cf1d2",
+                "name": "ხელოვნური ჰორტენზია",
+                "description": "ჰორტენზია ხელოვნური, დეკორატიული",
+                "price": 2500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/698b401e4fe07fe9e18a34b1",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "e417d208900e412cc7e21910",
+                "name": "ვარდისფერი ჩურჩული \"Pink Whisper Roses\"",
+                "description": "10 ნაზი, ელეგანტური ვარდი",
+                "price": 16500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69899c435b01ba0990cc38e0",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "e8153e199da5cf94eaaacf6d",
+                "name": "ალსტრომერია",
+                "description": "ალსტრომერია მარაგში არსებული ფერების მიხედვით",
+                "price": 5500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6a05ae47cf8c9f142af49eb9",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "ea25ad401969a54416a82a25",
+                "name": "მინი ვარდები კრაფტის ჩანთით (Have  a great day)",
+                "description": "",
+                "price": 11500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6985f1d25b01ba0990cbb9ca",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "ea679be5ad59389aca614f75",
+                "name": "\"დედოფალი\" The Queen",
+                "description": "სეზონური ყვავილების ყუთი",
+                "price": 15000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69749e169b938fe622d8fc00",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "ea9d0d6d69f426b48bee2657",
+                "name": "პიონისებრი ვარდები",
+                "description": "თაიგული  პიონისებრი ვარდისგან (მარაგში არსებული  ფერის მიხედვით)",
+                "price": 11900,
+                "original_price": 15500,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69bcf3f1e2d6c76324a653cf",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "ec137b39c24731c3d8afd2e5",
+                "name": "იისფერი ყუთი Purple box",
+                "description": "ყუთი იისფერი ყვავილებით",
+                "price": 17500,
+                "original_price": 19900,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69afa3bddd30e9dbd31d11aa",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "ec9327deb1730b91ae2491e4",
+                "name": "ხავერდოვანი პიონები",
+                "description": "თაიგული ხავედროვანი პიონებით",
+                "price": 8900,
+                "original_price": null,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6a0b2ff8e40e4d472b69074a",
+                    "blurhash": null
+                  },
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6a0b2ff8e40e4d472b69074b",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "ef226737b1e095bd40dfbdf4",
+                "name": "მინი ალსტრომერიების თაიგული",
+                "description": "პატარა თაიგულიალსტრომერიების",
+                "price": 4900,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69dcecdb6b1a81cc6834355c",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "f04f4d201af5ba35f9ec4b90",
+                "name": "red Piano aesthetic,,,",
+                "description": "5 ტოტი მეწამული ფერის პიონისებრი ვარდისა და ევკალიპტისგან  აწყობილი თაიგული",
+                "price": 18500,
+                "original_price": null,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69be23b7e2d6c76324a691f2",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "f19e67760f7088a572a65bca",
+                "name": "მისალოცი კალათა",
+                "description": "კალათა ქრიზანთემებით",
+                "price": 6500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f0c3e2de7f22b84d5294",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "f3fb0d8f12d7622ee777f5f3",
+                "name": "ყვავილების მიწა/  flower soil package 2 package",
+                "description": "ყვავილების მიწა 2  შეკვრა 2 კილოგრამიანი",
+                "price": 1600,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6961457a716635e9be1a4cd0",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "f43861b221f2ba7771fb1db8",
+                "name": "ჯუჯა ვარდების თაიგული  10 ც",
+                "description": "თაიგული ჯუჯა ვარდებით  (ფერების არჩევა შესაძლებელია)",
+                "price": 12500,
+                "original_price": 17500,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/696cda256d56bba1a43a8075",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "f4fcd383dc7c1780e67c73a1",
+                "name": "მინი კალათა \"პრინცესა\"",
+                "description": "კალათა ვარდისფერი ქრიზანთემებით",
+                "price": 5000,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69a6f0797d25f60394a1013e",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "f63e2a7f3e8c4e9189c626a6",
+                "name": "გერბერების თაიგული \"სისადავე\"",
+                "description": "მარაგში არსებული ყვავილებით",
+                "price": 6500,
+                "original_price": null,
+                "disabled_info": null,
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/69749e604af2fcbd36bd9538",
+                    "blurhash": null
+                  }
+                ]
+              },
+              {
+                "id": "f9eac9a576ba25783ac76789",
+                "name": "ყოჩივარდების თაიგული Spring",
+                "description": "თაიგული ყოჩივარდებით",
+                "price": 4000,
+                "original_price": null,
+                "disabled_info": {
+                  "disable_text": "Sold out",
+                  "disable_reason": null
+                },
+                "images": [
+                  {
+                    "url": "https://imageproxy.wolt.com/assets/6981ea0ee4940faa6a4ed3d9",
+                    "blurhash": null
+                  }
+                ]
+              }
+            ],
+            "options": [],
+            "variant_groups": []
+          }
+        }
+      }
+    ]
+  },
+  "links": {
+    "6bd7db1a938b94ee1eb4c837": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/sinarnare-itemid-6bd7db1a938b94ee1eb4c837",
+    "3a7874230e8e52c5566e6119": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/feradi-alstromeria-itemid-3a7874230e8e52c5566e6119",
+    "f43861b221f2ba7771fb1db8": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/juja-vardebis-taiguli-10-ts-itemid-f43861b221f2ba7771fb1db8",
+    "ea9d0d6d69f426b48bee2657": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/pionisebri-vardebi-itemid-ea9d0d6d69f426b48bee2657",
+    "a6d3283d951d8d2a2a3d94dc": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/pionisebri-vardebi-itemid-a6d3283d951d8d2a2a3d94dc",
+    "f3fb0d8f12d7622ee777f5f3": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/qvavilebis-mitsa-flower-soil-package-2-package-itemid-f3fb0d8f12d7622ee777f5f3",
+    "f19e67760f7088a572a65bca": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/misalotsi-kalata-itemid-f19e67760f7088a572a65bca",
+    "d92895a4c4d5c6e006d97584": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/taigulis-kveba-itemid-d92895a4c4d5c6e006d97584",
+    "d9bd416a79bde29e21643db7": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/iasamnebi-itemid-d9bd416a79bde29e21643db7",
+    "d5a11282fad5d23c5a0d1302": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/iasamnebis-kalata-itemid-d5a11282fad5d23c5a0d1302",
+    "806d7c94e66bf0270f167a64": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/iasmnebi-sashualo-zomis-itemid-806d7c94e66bf0270f167a64",
+    "2eac549918b5d30ce46324b2": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/iasamnebi-qutshi-itemid-2eac549918b5d30ce46324b2",
+    "127570bf62b2d899f7ea7611": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/chvilis-suntkva-baby-breath-itemid-127570bf62b2d899f7ea7611",
+    "7d48d1dc0de50c46f94b5758": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/momtsonkhar-i-like-you-itemid-7d48d1dc0de50c46f94b5758",
+    "315ff1e62e890bb74b9407ac": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/miqvarkhar-i-love-you-itemid-315ff1e62e890bb74b9407ac",
+    "8da4f0b986443ad0e98991c5": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/samudamod-forever-itemid-8da4f0b986443ad0e98991c5",
+    "3abd6f968c3b81ff24721f04": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/sprei-vardebi-motsnul-chantashi-l-itemid-3abd6f968c3b81ff24721f04",
+    "34eded8d4b0ab6dd81d88b44": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/sprei-vardebi-masiur-motsnul-chantashi-xl-itemid-34eded8d4b0ab6dd81d88b44",
+    "7e88e55fe2047cb9b75f3c56": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/tsiteli-vardebis-kalata-red-rose-basket-m-itemid-7e88e55fe2047cb9b75f3c56",
+    "c3f29c81ae7b5d756ae3fc3c": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/tsiteli-vardebis-kalata-l-itemid-c3f29c81ae7b5d756ae3fc3c",
+    "8247e64ab14d828a2478b3e2": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/tsiteli-vardebis-kalata-red-rose-basket-xl-itemid-8247e64ab14d828a2478b3e2",
+    "360cd6fde78fba36c95eb278": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/quti-bobo-bobo-balloons-itemid-360cd6fde78fba36c95eb278",
+    "07bc4ab79cc7510219a4040a": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/chemi-siqvarulis-ena-my-love-language-itemid-07bc4ab79cc7510219a4040a",
+    "18ef5dcc1491ddd6c6ba0ba8": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/sachukari-shentvis-gift-for-you-itemid-18ef5dcc1491ddd6c6ba0ba8",
+    "c61765a6309a48862f2d262d": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/tsiteli-vardebi-sasachukre-shokoladi-itemid-c61765a6309a48862f2d262d",
+    "767b0b0c1ad74d2e9f951aaf": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/mini-stichi-itemid-767b0b0c1ad74d2e9f951aaf",
+    "5d88dd2c096b42db09b1cfcb": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/heliumis-datunia-itemid-5d88dd2c096b42db09b1cfcb",
+    "5b55fa699f952fdb61e38a05": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/sachukari-becouse-you-are-special-itemid-5b55fa699f952fdb61e38a05",
+    "b25757e55bc8f2935d500a27": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/qvelaferi-siqvarulze-all-about-love-itemid-b25757e55bc8f2935d500a27",
+    "5a5d1d7b6479e06fc99cd421": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/sachukari-margaliti-itemid-5a5d1d7b6479e06fc99cd421",
+    "134e99850edc0e47a904f5a0": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/the-story-about-love-itemid-134e99850edc0e47a904f5a0",
+    "99da0fefdd270076213f9aa8": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/mortskhvi-vardisferi-shy-pink-white-itemid-99da0fefdd270076213f9aa8",
+    "e417d208900e412cc7e21910": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/vardisferi-churchuli-pink-whisper-roses-itemid-e417d208900e412cc7e21910",
+    "5b6c632ece74c5d21756737d": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/pionisebri-vardebi-anu-golden-melon-romance-itemid-5b6c632ece74c5d21756737d",
+    "3d16fe15f48982e16f14129b": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/dedofali-the-queen-itemid-3d16fe15f48982e16f14129b",
+    "784afe5e69a210864060d5dd": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/be-my-valentine-itemid-784afe5e69a210864060d5dd",
+    "2662a102b0c623c4ed45909c": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/siqvaruli-romelits-ar-kreba-itemid-2662a102b0c623c4ed45909c",
+    "146b31e384abfc725252cabe": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/feradi-ghrublebi-itemid-146b31e384abfc725252cabe",
+    "609cd0ec85673f9c09e834c5": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/zafkhulis-mshveneba-itemid-609cd0ec85673f9c09e834c5",
+    "192558372a9f0e6a5cecb073": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/kalata-sezonuri-miksi-itemid-192558372a9f0e6a5cecb073",
+    "4a1844aad95de1c1ec28f0be": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/tsisartqela-baby-rainbow-itemid-4a1844aad95de1c1ec28f0be",
+    "c230d520b099f56b08ee737b": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/lilia-igive-shroshani-itemid-c230d520b099f56b08ee737b",
+    "9d6b281b8938518845fc1096": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/sinatife-itemid-9d6b281b8938518845fc1096",
+    "ea679be5ad59389aca614f75": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/dedofali-the-queen-itemid-ea679be5ad59389aca614f75",
+    "237c63fe7095b8b840c733f3": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/ise-ubralod-top-pick-itemid-237c63fe7095b8b840c733f3",
+    "9899e57f7b960d826b0c6ff0": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/juja-vardebis-taiguli-itemid-9899e57f7b960d826b0c6ff0",
+    "73c2abd4f8601e409b0d1b56": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/kalata-gerberit-itemid-73c2abd4f8601e409b0d1b56",
+    "94cd25ecd644b6b2354ca08c": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/saotsreba-miracle-itemid-94cd25ecd644b6b2354ca08c",
+    "f63e2a7f3e8c4e9189c626a6": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/gerberebis-taiguli-sisadave-itemid-f63e2a7f3e8c4e9189c626a6",
+    "b7792761010f164b1acd7a50": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/samefo-eleganturoba-royal-ellegance-itemid-b7792761010f164b1acd7a50",
+    "6c1b59dc12883d9311b320cb": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/mkholod-shentvis-just-for-you-itemid-6c1b59dc12883d9311b320cb",
+    "7e77f33c956896ade7a08752": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/kraft-kalata-itemid-7e77f33c956896ade7a08752",
+    "2d14e72ce8591691d0afc380": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/juja-vardebis-taiguli-20-ts-itemid-2d14e72ce8591691d0afc380",
+    "c35e8a41f5375727ed1bf587": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/vardebi-qutshi-roses-in-a-box-itemid-c35e8a41f5375727ed1bf587",
+    "2e8cde1db70de7affd1fe58f": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/narinji-itemid-2e8cde1db70de7affd1fe58f",
+    "8a80f51869662224a10a777e": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/20-vardisferi-vardi-blush-itemid-8a80f51869662224a10a777e",
+    "4acf646d2d9955935d9ba4c3": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/qviteli-krizantemebi-itemid-4acf646d2d9955935d9ba4c3",
+    "f9eac9a576ba25783ac76789": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/qochivardebis-taiguli-spring-itemid-f9eac9a576ba25783ac76789",
+    "3e41d0ac65f5a787e5f4a648": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/1-tsiteli-vardi-itemid-3e41d0ac65f5a787e5f4a648",
+    "170efcd2a9cdd58cd2f60b2e": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/vardisferi-quti-pink-box-itemid-170efcd2a9cdd58cd2f60b2e",
+    "65b6f99b056344620f50d49e": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/emotsia-itemid-65b6f99b056344620f50d49e",
+    "182d9c8a602c95beec3bad52": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/pinky-itemid-182d9c8a602c95beec3bad52",
+    "82618f05316bbae06becd91e": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/astromeriebis-chanta-itemid-82618f05316bbae06becd91e",
+    "65514be8272e6f1880aaa490": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/iisferi-kotsna-purple-kiss-itemid-65514be8272e6f1880aaa490",
+    "5bc924689b671137fcd1d24c": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/kalata-mkholod-shentvis-just-for-you-itemid-5bc924689b671137fcd1d24c",
+    "ea25ad401969a54416a82a25": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/mini-vardebi-kraftis-chantit-have-a-great-day-itemid-ea25ad401969a54416a82a25",
+    "41b42e754ffa1a76043e1a48": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/krizantemebi-kraft-is-chantit-kraft-bag-of-seasonal-crizantema-itemid-41b42e754ffa1a76043e1a48",
+    "b40d79720267fa1699188dfd": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/1-stem-of-ellegance-royal-lilly-itemid-b40d79720267fa1699188dfd",
+    "b55246965449d0dc3bb8ec89": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/siferade-itemid-b55246965449d0dc3bb8ec89",
+    "c8ee401209aec8715792be9d": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/zghapari-itemid-c8ee401209aec8715792be9d",
+    "1f368ba777de3d4b0233523b": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/just-because-itemid-1f368ba777de3d4b0233523b",
+    "40edba3fa23f20da344c08df": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/otsneba-itemid-40edba3fa23f20da344c08df",
+    "c2023a965d1697043af79652": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/1-tetri-vardi-itemid-c2023a965d1697043af79652",
+    "b7917ec13a70f3349c38e399": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/iasamnebi-itemid-b7917ec13a70f3349c38e399",
+    "86eea9d49869921586b18e27": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/dghis-taiguli-itemid-86eea9d49869921586b18e27",
+    "caf2fb70a2934212d2298fbb": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/madam-rose-itemid-caf2fb70a2934212d2298fbb",
+    "7207462c4254fa005eb593ef": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/tkbili-emotsia-itemid-7207462c4254fa005eb593ef",
+    "39ce21396bca0ff067cb35f3": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/dratsena-dracena-itemid-39ce21396bca0ff067cb35f3",
+    "78e2134849f18ee675d6dd34": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/heliumis-tsiteli-guli-itemid-78e2134849f18ee675d6dd34",
+    "495671f9a9e6e967f0be51f6": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/tsiteli-guli-itemid-495671f9a9e6e967f0be51f6",
+    "90c674101d70bda948a253ab": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/tsiteli-guli-itemid-90c674101d70bda948a253ab",
+    "ba4dedc28a0037c85801cedb": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/5-ts-vardisferi-guli-itemid-ba4dedc28a0037c85801cedb",
+    "8905e94b21a0cf353642f030": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/1-tsali-heliumis-datunia-itemid-8905e94b21a0cf353642f030",
+    "3dfff3e92dd56f8bc3ed90be": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/khelovnuri-mindvris-qvavilebis-taiguli-itemid-3dfff3e92dd56f8bc3ed90be",
+    "0a59824b929c859c0f7a46bb": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/sasachukre-shokoladi-itemid-0a59824b929c859c0f7a46bb",
+    "5e86f911c525dcb7970ba11b": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/giganti-stichi-itemid-5e86f911c525dcb7970ba11b",
+    "b51f1749e7f73e0924f8e097": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/mini-stichi-itemid-b51f1749e7f73e0924f8e097",
+    "e0a2746c940cec0f8f6cf1d2": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/khelovnuri-hortenzia-itemid-e0a2746c940cec0f8f6cf1d2",
+    "8f79180bdcf9ffd15cac473d": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/hortenzia-itemid-8f79180bdcf9ffd15cac473d",
+    "9a3ca761da777a6b9c3221a8": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/delfiniumi-firuzisferi-mshveniereba-itemid-9a3ca761da777a6b9c3221a8",
+    "b157b9390d567cfc0ad06a03": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/sprei-vardebi-motsnul-chantashi-l-itemid-b157b9390d567cfc0ad06a03",
+    "88f79a68a3f17993157cda63": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/dedofali-the-queen-itemid-88f79a68a3f17993157cda63",
+    "cdbf34d8d852b3c89517e919": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/sasachukre-shokoladi-itemid-cdbf34d8d852b3c89517e919",
+    "98f98700762c77bd03536384": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/kalata-gvirila-itemid-98f98700762c77bd03536384",
+    "2926713ac7aa110a82f5f9ec": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/mini-kalata-itemid-2926713ac7aa110a82f5f9ec",
+    "048c7957642f966a64fef652": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/quti-gvirila-itemid-048c7957642f966a64fef652",
+    "528438507755e6776d4d812f": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/quti-mzesumzirebit-itemid-528438507755e6776d4d812f",
+    "977fc1af1093bd24e75c24a3": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/taiguli-mzesumzirebit-itemid-977fc1af1093bd24e75c24a3",
+    "3e0f4bdebfdbc5132fbcc448": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/quti-sinaze-itemid-3e0f4bdebfdbc5132fbcc448",
+    "2e08d2665bcbc409c63eacb7": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/qviteli-kalata-itemid-2e08d2665bcbc409c63eacb7",
+    "2908cace425ac04995975564": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/tetri-kalata-itemid-2908cace425ac04995975564",
+    "9ff64b42ceb2b60e05565372": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/vardisferi-kalata-itemid-9ff64b42ceb2b60e05565372",
+    "8543124572ce68e1f5b0c40d": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/kalata-tserodena-itemid-8543124572ce68e1f5b0c40d",
+    "b80583f4da51f49905f2b177": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/kalata-gvirilebis-samqaro-itemid-b80583f4da51f49905f2b177",
+    "8af0a84ca3e8e898056e5755": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/feradi-quti-gazafkhulis-saghamo-itemid-8af0a84ca3e8e898056e5755",
+    "035072ef28574e7ce14f0b18": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/feradi-quti-gazafkhulis-dila-itemid-035072ef28574e7ce14f0b18",
+    "f4fcd383dc7c1780e67c73a1": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/mini-kalata-printsesa-itemid-f4fcd383dc7c1780e67c73a1",
+    "713aea4c159c66d9651b1deb": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/mini-kalata-limoni-itemid-713aea4c159c66d9651b1deb",
+    "c385d13f5a9b6e0422941708": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/quti-patsatsina-itemid-c385d13f5a9b6e0422941708",
+    "9cefac2ed4ead012d19958e4": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/gazafkhulis-tsvima-itemid-9cefac2ed4ead012d19958e4",
+    "ec137b39c24731c3d8afd2e5": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/iisferi-quti-purple-box-itemid-ec137b39c24731c3d8afd2e5",
+    "f04f4d201af5ba35f9ec4b90": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/red-piano-aesthetic-itemid-f04f4d201af5ba35f9ec4b90",
+    "3c70504de78f2e5dc69de975": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/1-tetri-vardi-itemid-3c70504de78f2e5dc69de975",
+    "3cff2ae8c8a7db3973aea16a": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/mshvenieri-irisi-itemid-3cff2ae8c8a7db3973aea16a",
+    "488cf2d6e6946bc6306d8762": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/iasamnebis-haerovani-taiguli-itemid-488cf2d6e6946bc6306d8762",
+    "ef226737b1e095bd40dfbdf4": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/mini-alstromeriebis-taiguli-itemid-ef226737b1e095bd40dfbdf4",
+    "64444ef6b98783e81a5ad8fe": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/mini-juja-vardebis-taiguli-sinaze-itemid-64444ef6b98783e81a5ad8fe",
+    "0250201614e9c12103809243": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/batsi-vardisferi-itemid-0250201614e9c12103809243",
+    "d66b6c671059d937c07b24b3": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/mshvenieri-irisi-itemid-d66b6c671059d937c07b24b3",
+    "e8153e199da5cf94eaaacf6d": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/alstromeria-itemid-e8153e199da5cf94eaaacf6d",
+    "ec9327deb1730b91ae2491e4": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/khaverdovani-pionebi-itemid-ec9327deb1730b91ae2491e4",
+    "604d2de63a5e2dda350dd95d": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/pionebi-itemid-604d2de63a5e2dda350dd95d",
+    "a810b24d51506965cb4be263": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/pionebis-taiguli-itemid-a810b24d51506965cb4be263",
+    "b1769b12f441ad5553f0f711": "https://wolt.com/ka/geo/tbilisi/venue/bloom-tbilisi1/pionebi-itemid-b1769b12f441ad5553f0f711"
+  }
+}
